@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="258" viewBox="0 0 990 258" fill="none" role="img" aria-label="Terminal"><title>Terminal</title>
+<defs><linearGradient id="ab990258" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#38BDF8"/></linearGradient><linearGradient id="bg990258" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1624"/><stop offset="1" stop-color="#0B121D"/></linearGradient><pattern id="dots990258" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#22314A" opacity="0.55"/></pattern></defs>
+<rect x="0.5" y="0.5" width="989" height="257" rx="12" fill="url(#bg990258)" stroke="#22314A"/>
+<rect x="0.5" y="0.5" width="989" height="257" rx="12" fill="url(#dots990258)"/>
+<rect x="1" y="1" width="988" height="4" rx="2" fill="url(#ab990258)"/>
+<path d="M12 28 V12 H28" stroke="#34D399" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+<path d="M962 12 H978 V28" stroke="#34D399" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+<path d="M12 230 V246 H28" stroke="#34D399" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+<path d="M962 246 H978 V230" stroke="#34D399" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+<rect x="1" y="1" width="988" height="40" rx="12" fill="#1A2637" opacity="0.85"/>
+<rect x="1" y="30" width="988" height="11" fill="#1A2637" opacity="0.85"/>
+<circle cx="28" cy="21" r="5.5" fill="#FF5F57"/><circle cx="48" cy="21" r="5.5" fill="#FEBC2E"/><circle cx="68" cy="21" r="5.5" fill="#28C840"/>
+<text x="92" y="26" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#8497AD" letter-spacing="0.6">guardian_x@kali: ~/profile</text>
+<line x1="34" y1="41" x2="956" y2="41" stroke="#22314A"/>
+<text x="34" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#34D399">$ whoami</text>
+<text x="34" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">shanto bormon  ·  cyber security researcher</text>
+<text x="34" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#34D399">$ cat focus.txt</text>
+<text x="34" y="146" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">web app pentesting · bug bounty · python automation</text>
+<text x="34" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#34D399">$ ls disclosures/</text>
+<text x="34" y="194" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">hopenity-jwt-ato.md   geotjek-xss.md   justeat-ip-disclosure.md</text>
+<text x="34" y="236" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#34D399">$ </text>
+<rect x="52" y="224" width="9" height="16" rx="1.5" fill="#34D399" opacity="0.9"/>
+</svg>

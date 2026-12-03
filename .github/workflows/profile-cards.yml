@@ -1,0 +1,62 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: "0 3 * * *"      # daily, 03:00 UTC (09:00 Dhaka)
+  workflow_dispatch:          # manual "Run workflow" button
+  push:
+    branches: [main]
+    paths:
+      - "build_cards.py"
+      - "build_banner.py"
+      - "fetch_stats.py"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python fetch_stats.py
+
+      - name: Render SVG cards
+        run: |
+          python build_cards.py
+          python build_banner.py
+
+      - name: Render PNG copies (optional)
+        continue-on-error: true
+        run: |
+          pip install --quiet cairosvg
+          python - <<'PY'
+          import cairosvg
+          for name in ("banner",):
+              for theme in ("dark", "light"):
+                  cairosvg.svg2png(url=f"assets/{name}-{theme}.svg",
+                                   write_to=f"assets/{name}-{theme}.png",
+                                   output_width=2560)
+          PY
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data
+          if git diff --cached --quiet; then
+            echo "No changes — cards already up to date."
+          else
+            git commit -m "chore: refresh profile cards [skip ci]"
+            git push
+          fi

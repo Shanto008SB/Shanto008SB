@@ -1,0 +1,66 @@
+{
+ "repos": 12,
+ "stars": 8,
+ "followers": 3,
+ "following": 6,
+ "since": 2025,
+ "langs": [
+  [
+   "Other",
+   3
+  ],
+  [
+   "Python",
+   3
+  ],
+  [
+   "CSS",
+   1
+  ],
+  [
+   "HTML",
+   1
+  ],
+  [
+   "JavaScript",
+   1
+  ],
+  [
+   "Kotlin",
+   1
+  ]
+ ],
+ "top_repos": [
+  {
+   "name": "Tic-Tack-Toy",
+   "stars": 3,
+   "lang": "JavaScript",
+   "url": "https://github.com/Shanto008SB/Tic-Tack-Toy"
+  },
+  {
+   "name": "AstroMind",
+   "stars": 1,
+   "lang": "Python",
+   "url": "https://github.com/Shanto008SB/AstroMind"
+  },
+  {
+   "name": "penetration-testing-guide",
+   "stars": 1,
+   "lang": "\u2014",
+   "url": "https://github.com/Shanto008SB/penetration-testing-guide"
+  },
+  {
+   "name": "Steps-of-XSS-SQLI",
+   "stars": 1,
+   "lang": "\u2014",
+   "url": "https://github.com/Shanto008SB/Steps-of-XSS-SQLI"
+  },
+  {
+   "name": "Hacker_Kal_AI",
+   "stars": 1,
+   "lang": "HTML",
+   "url": "https://github.com/Shanto008SB/Hacker_Kal_AI"
+  }
+ ],
+ "updated": "2026-12-03"
+}
