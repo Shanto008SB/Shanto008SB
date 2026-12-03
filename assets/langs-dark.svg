@@ -13,26 +13,26 @@
 <line x1="34" y1="66" x2="956" y2="66" stroke="#22314A"/>
 <text x="34" y="105" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">Python</text>
 <rect x="154" y="94" width="742" height="10" rx="5" fill="#1A2637"/>
-<rect x="154" y="94" width="222.6" height="10" rx="5" fill="#34D399"/>
-<text x="956" y="105" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">30%</text>
+<rect x="154" y="94" width="269.8" height="10" rx="5" fill="#34D399"/>
+<text x="956" y="105" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">36%</text>
 <text x="34" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">CSS</text>
 <rect x="154" y="126" width="742" height="10" rx="5" fill="#1A2637"/>
-<rect x="154" y="126" width="74.2" height="10" rx="5" fill="#34D399"/>
-<text x="956" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">10%</text>
+<rect x="154" y="126" width="67.5" height="10" rx="5" fill="#34D399"/>
+<text x="956" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">9%</text>
 <text x="34" y="169" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">HTML</text>
 <rect x="154" y="158" width="742" height="10" rx="5" fill="#1A2637"/>
-<rect x="154" y="158" width="74.2" height="10" rx="5" fill="#38BDF8"/>
-<text x="956" y="169" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">10%</text>
+<rect x="154" y="158" width="67.5" height="10" rx="5" fill="#38BDF8"/>
+<text x="956" y="169" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">9%</text>
 <text x="34" y="201" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">JavaScript</text>
 <rect x="154" y="190" width="742" height="10" rx="5" fill="#1A2637"/>
-<rect x="154" y="190" width="74.2" height="10" rx="5" fill="#38BDF8"/>
-<text x="956" y="201" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">10%</text>
+<rect x="154" y="190" width="67.5" height="10" rx="5" fill="#38BDF8"/>
+<text x="956" y="201" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">9%</text>
 <text x="34" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">Kotlin</text>
 <rect x="154" y="222" width="742" height="10" rx="5" fill="#1A2637"/>
-<rect x="154" y="222" width="74.2" height="10" rx="5" fill="#8497AD"/>
-<text x="956" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">10%</text>
+<rect x="154" y="222" width="67.5" height="10" rx="5" fill="#8497AD"/>
+<text x="956" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">9%</text>
 <text x="34" y="265" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#B6C4D6">Other</text>
 <rect x="154" y="254" width="742" height="10" rx="5" fill="#1A2637"/>
-<rect x="154" y="254" width="222.6" height="10" rx="5" fill="#34D399"/>
-<text x="956" y="265" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">30%</text>
+<rect x="154" y="254" width="202.4" height="10" rx="5" fill="#34D399"/>
+<text x="956" y="265" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5" fill="#B6C4D6" text-anchor="end">27%</text>
 </svg>
